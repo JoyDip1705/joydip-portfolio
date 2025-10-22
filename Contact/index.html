@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Contact - JOY DIP</title>
+
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="contact.css">
+</head>
+<body>
+  <header class="contact-header">
+    <a class="back" href="../index.html">← Back to Home</a>
+    <h1>Contact Me</h1>
+  </header>
+
+  <main class="contact-main">
+    <section class="info-section">
+      <p>Let’s connect! I’m always open to questions, collaborations, or discussions about bioinformatics research.</p>
+
+      <div class="contact-cards">
+        <div class="card">
+          <i class="fa-solid fa-envelope"></i>
+          <h3>Email</h3>
+          <p><a href="mailto:joydipbarua143@gmail.com">joydipbarua143@gmail.com</a></p>
+        </div>
+
+        <div class="card">
+          <i class="fa-brands fa-linkedin-in"></i>
+          <h3>LinkedIn</h3>
+          <p><a href="https://www.linkedin.com/in/joy-dip-barua-6703561b3" target="_blank">joy-dip-barua</a></p>
+        </div>
+
+        <div class="card">
+          <i class="fa-brands fa-github"></i>
+          <h3>GitHub</h3>
+          <p><a href="https://github.com/JoyDip1705" target="_blank">JoyDip1705</a></p>
+        </div>
+
+        <div class="card">
+          <i class="fa-brands fa-researchgate"></i>
+          <h3>ResearchGate</h3>
+          <p><a href="https://www.researchgate.net/profile/Joy-Dip-Barua" target="_blank">Joy Dip Barua</a></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact form -->
+    <section class="form-section">
+      <h2>Ask me anything</h2>
+      <form id="contactForm" action="https://formspree.io/f/xwprjovo" method="POST">
+        <input type="text" name="name" id="name" placeholder="Your Name" required>
+        <input type="email" name="email" id="email" placeholder="Your Email" required>
+        <textarea name="message" id="message" placeholder="Your Message..." required></textarea>
+		<!-- optional metadata -->
+        <input type="hidden" name="_subject" value="New message from portfolio">
+        <input type="hidden" name="_replyto" value="true">
+		
+        <button type="submit" class="btn-submit"><i class="fa-regular fa-paper-plane"></i> Submit</button>
+      </form>
+
+      <p id="status"></p>
+    </section>
+  </main>
+
+  <footer class="contact-footer">
+    <p>© JOY DIP — Get in touch anytime!</p>
+  </footer>
+
+  <script src="contact.js"></script>
+</body>
+</html>

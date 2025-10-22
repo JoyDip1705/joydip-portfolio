@@ -1,0 +1,191 @@
+/* Research page styles - save as Research/research.css */
+
+:root{
+  --bg: #0f1b34;
+  --card: #1f2a44;
+  --accent: #ff4b5c;
+  --muted: #bfcbdc;
+  --text: #ffffff;
+}
+
+*{box-sizing: border-box;margin:0;padding:0}
+html,body{height:100%}
+body{
+  font-family: 'Segoe UI', sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+  padding-bottom: 60px;
+}
+
+/* header */
+.research-header{
+  display:flex;
+  gap:20px;
+  align-items:center;
+  justify-content:space-between;
+  padding:18px 28px;
+  position:sticky;
+  top:0;
+  background: rgba(15,27,52,0.95);
+  border-bottom: 1px solid rgba(255,255,255,0.03);
+  z-index: 20;
+}
+
+.back-link{
+  color: var(--muted);
+  text-decoration:none;
+  font-size:0.95rem;
+}
+.back-link:hover{color:var(--accent)}
+
+.nav-title{
+  font-weight:700;
+  font-size:1.15rem;
+  color: var(--text);
+}
+
+/* main layout */
+.research-main{
+  display:flex;
+  gap:30px;
+  padding:40px;
+  align-items:flex-start;
+  justify-content:center;
+  flex-wrap:wrap;
+}
+
+/* each half */
+.half{
+  flex:1 1 420px;
+  max-width:720px;
+  min-width:300px;
+}
+
+/* header/button that toggles panel */
+.panel-toggle{
+  width:100%;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:12px;
+  background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+  border: 1px solid rgba(255,255,255,0.03);
+  color:var(--text);
+  padding:20px;
+  border-radius:14px;
+  cursor:pointer;
+  text-align:left;
+}
+.panel-toggle h2{font-size:1.25rem;margin-bottom:6px}
+.panel-toggle .small{font-size:0.85rem;color:var(--muted)}
+
+.panel-toggle .icon{
+  font-size:1.5rem;
+  color: var(--muted);
+}
+
+/* content area */
+.panel-content{
+  margin-top:16px;
+  background: var(--card);
+  border-radius:14px;
+  padding:22px;
+  border: 1px solid rgba(255,255,255,0.03);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.35);
+}
+
+/* lists */
+.pub-list, .conf-list{
+  list-style: none;
+  display:flex;
+  flex-direction:column;
+  gap:18px;
+}
+
+.pub-list li, .conf-list li{
+  background: rgba(255,255,255,0.02);
+  padding:14px;
+  border-radius:10px;
+  line-height:1.4;
+}
+
+.pub-list li .meta, .conf-list li .conf-date{
+  color: var(--muted);
+  font-size:0.9rem;
+}
+
+.link{
+  color:var(--accent);
+  text-decoration:none;
+  font-weight:600;
+  display:inline-block;
+  margin-top:6px;
+}
+.link:hover{text-decoration:underline}
+
+/* projects */
+.projects .project-item{
+  background: rgba(255,255,255,0.02);
+  padding:14px;
+  border-radius:10px;
+  margin-bottom:12px;
+  line-height:1.4;
+}
+
+/* field label color (same as .link) */
+.field-label{
+  color: var(--accent);
+  font-weight:700;
+  margin-right:6px;
+}
+
+/* inner tabs */
+.inner-tabs{
+  display:flex;
+  gap:10px;
+  margin-bottom:16px;
+  flex-wrap:wrap;
+}
+.inner-tab{
+  background: rgba(255,255,255,0.02);
+  border:1px solid rgba(255,255,255,0.03);
+  padding:8px 14px;
+  border-radius:999px;
+  cursor:pointer;
+  color:var(--muted);
+  font-weight:700;
+}
+.inner-tab.active{
+  background: var(--accent);
+  color: #fff;
+  border-color: var(--accent);
+}
+
+/* inner content */
+.inner-content{
+  margin-top:8px;
+}
+
+/* headings */
+.section-sub{
+  color: var(--accent);
+  margin-bottom:12px;
+  font-size:1rem;
+}
+
+/* footer */
+.research-footer{
+  margin-top:30px;
+  text-align:center;
+  color:var(--muted);
+  padding:18px;
+}
+
+/* small screens */
+@media (max-width:860px){
+  .research-main{padding:22px; gap:18px}
+  .panel-toggle{padding:16px}
+  .panel-content{padding:16px}
+}
